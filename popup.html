@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Reply Timer for X</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="topbar"><span>reply timer</span><span>x.com</span></div>
+  <div class="logo"><div class="logo-img"></div></div>
+  <h1>Reply Timer for X</h1>
+  <div class="sub">/reply-timer</div>
+  <div id="status" class="status ready">Ready to reply</div>
+
+  <label class="row">
+    <span>Lock Reply button during wait</span>
+    <input type="checkbox" id="lock">
+  </label>
+  <label class="row">
+    <span>Show countdown bar</span>
+    <input type="checkbox" id="bar">
+  </label>
+  <label class="row">
+    <span>Wait time (seconds)</span>
+    <input type="number" id="seconds" min="5" max="120" step="1">
+  </label>
+
+  <button id="reset">Reset timer now</button>
+  <script src="popup.js"></script>
+</body>
+</html>

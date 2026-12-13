@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Reply Timer for X",
+  "version": "1.0.0",
+  "description": "A 30-second reply timer for X. Shows a countdown bar and locks the Reply button so your replies don't go to spam.",
+  "permissions": ["storage"],
+  "icons": { "16": "icon16.png", "48": "icon48.png", "128": "icon128.png" },
+  "action": {
+    "default_title": "Reply Timer for X",
+    "default_popup": "popup.html",
+    "default_icon": { "16": "icon16.png", "48": "icon48.png", "128": "icon128.png" }
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://x.com/*", "https://twitter.com/*"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
